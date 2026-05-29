@@ -17,7 +17,7 @@
         <a class="brand" href="#top">PRV</a>
         <div class="nav-links">
           <a href="#experience">Experience</a>
-          <a href="#project">Project</a>
+          <a href="#project">Projects</a>
           <a href="#skills">Skills</a>
           <a href="#contact">Contact</a>
         </div>
@@ -163,6 +163,47 @@
         <a class="text-link" href="https://github.com/PRVSTUDENT/PPP-project">Open project on GitHub</a>
       </section>
 
+      <section class="section" aria-labelledby="undergraduate-projects-title">
+        <p class="section-kicker">Selected B.E. Projects</p>
+        <h2 id="undergraduate-projects-title">Mechanical design and product engineering work.</h2>
+        <div class="project-grid">
+          <article>
+            <span>Final Year Project</span>
+            <h3>HALEU-TRISO Particle Fuel-Based Reactor for Celestial Body Exploration</h3>
+            <p>
+              Designed and analyzed a compact heat-pipe-based nuclear power concept for
+              long-duration planetary exploration as part of a four-member team. The work
+              later led to a peer-reviewed publication in <em>Annals of Nuclear Energy</em>.
+            </p>
+          </article>
+          <article>
+            <span>Product Concept</span>
+            <h3>Liquid Dispenser Design</h3>
+            <p>
+              Worked with a team in association with a startup to develop a multi-container
+              liquid dispenser concept, including mechanical layout, enclosure modeling, and
+              product visualization.
+            </p>
+          </article>
+          <article>
+            <span>Aerodesign</span>
+            <h3>Albatross RC Aircraft</h3>
+            <p>
+              Designed and built an RC aircraft with a four-member team, applying
+              aerodynamic design, CAD modeling, fabrication, and assembly practices.
+            </p>
+          </article>
+          <article>
+            <span>Design Challenge</span>
+            <h3>Autodesk Design Challenge Rover Model</h3>
+            <p>
+              Created a competition model using Fusion 360 and AutoCAD, strengthening
+              mechanical design, CAD surfacing, assembly modeling, and presentation skills.
+            </p>
+          </article>
+        </div>
+      </section>
+
       <section class="section" aria-labelledby="publication-title">
         <p class="section-kicker">Publication</p>
         <h2 id="publication-title">Research Publication</h2>
@@ -210,10 +251,24 @@
           <h2 id="contact-title">Let’s connect.</h2>
         </div>
         <div class="contact-links">
-          <a href="mailto:pruthviraja.reddy-vandavagali@student.tu-freiberg.de">Student email</a>
-          <a href="mailto:pruthviapril2000@gmail.com">Personal email</a>
-          <a href="https://www.linkedin.com/in/pruthvirajareddyv">LinkedIn</a>
-          <a href="https://github.com/PRVSTUDENT/PPP-project">GitHub</a>
+          <div class="contact-card">
+            <span>Student email</span>
+            <strong>pruthviraja.reddy-vandavagali@student.tu-freiberg.de</strong>
+            <button type="button" data-copy="pruthviraja.reddy-vandavagali@student.tu-freiberg.de">Copy</button>
+          </div>
+          <div class="contact-card">
+            <span>Personal email</span>
+            <strong>pruthviapril2000@gmail.com</strong>
+            <button type="button" data-copy="pruthviapril2000@gmail.com">Copy</button>
+          </div>
+          <a class="contact-card link-card" href="https://www.linkedin.com/in/pruthvirajareddyv">
+            <span>LinkedIn</span>
+            <strong>linkedin.com/in/pruthvirajareddyv</strong>
+          </a>
+          <a class="contact-card link-card" href="https://github.com/PRVSTUDENT">
+            <span>GitHub</span>
+            <strong>github.com/PRVSTUDENT</strong>
+          </a>
         </div>
       </section>
     </main>
@@ -222,5 +277,24 @@
       <p>© 2026 Pruthviraja Reddy Vandavagali</p>
       <a href="#top">Back to top</a>
     </footer>
+    <script>
+      document.querySelectorAll("[data-copy]").forEach((button) => {
+        button.addEventListener("click", async () => {
+          const value = button.getAttribute("data-copy");
+          try {
+            await navigator.clipboard.writeText(value);
+            button.textContent = "Copied";
+            window.setTimeout(() => {
+              button.textContent = "Copy";
+            }, 1800);
+          } catch {
+            button.textContent = "Copy failed";
+            window.setTimeout(() => {
+              button.textContent = "Copy";
+            }, 1800);
+          }
+        });
+      });
+    </script>
   </body>
 </html>
